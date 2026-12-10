@@ -1,0 +1,139 @@
+{
+  "levelId": "pro",
+  "cycle": "professional",
+  "code": "PRO",
+  "cefrRange": "B1 – C1",
+  "examAlignment": "Workplace & Executive Communication",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[CORPORATE / PROFESSIONAL SYLLABUS PLACEHOLDER] Paste your institution, company, or ESP (English for Specific Purposes) training syllabus here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_BUSINESS_WRITING_COMPETENCY_HERE",
+      "PASTE_MEETINGS_AND_PRESENTATIONS_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Modular CEFR B1–C1 workplace English starter unit included for Phase 1 preview."
+  },
+  "sequences": [
+    {
+      "id": "pro-seq-1",
+      "number": 1,
+      "titleEn": "Executive Emails, Meetings & Interviews",
+      "titleAr": "البريد المهني والاجتماعات ومقابلات العمل",
+      "titleFr": "E-mails professionnels, réunions et entretiens",
+      "theme": "Workplace Communication",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "pro-seq-1-sec-1",
+          "titleEn": "Clarifying Action Items & Polite Diplomacy",
+          "titleAr": "توضيح المهام واللباقة المهنية",
+          "titleFr": "Clarifier les actions et la diplomatie professionnelle",
+          "focusSkills": ["reading", "writing", "speaking", "listening"],
+          "maxNewWords": 8,
+          "vocabulary": [
+            {
+              "id": "pro-w-deliverable",
+              "word": "Deliverable",
+              "phonetic": "/dɪˈlɪvərəbl/",
+              "arabicHint": "مُخرج / نتيجة مطلوبة",
+              "frenchHint": "Livrable",
+              "exampleSentence": "Let's confirm the timeline for each Q2 deliverable.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "pro-w-align",
+              "word": "Align",
+              "phonetic": "/əˈlaɪn/",
+              "arabicHint": "يتوافق / ينسق",
+              "frenchHint": "Aligner",
+              "exampleSentence": "We need to align on priorities before Thursday's client call.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-concise",
+              "word": "Concise",
+              "phonetic": "/kənˈsaɪs/",
+              "arabicHint": "موجز وواضح",
+              "frenchHint": "Concis",
+              "exampleSentence": "Keep executive summaries concise and action-oriented.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "pro-w-escalate",
+              "word": "Follow up",
+              "phonetic": "/ˈfɒləʊ ʌp/",
+              "arabicHint": "يتابع",
+              "frenchHint": "Faire le suivi",
+              "exampleSentence": "I will follow up with the engineering lead tomorrow morning.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "pro-w-stakeholder",
+              "word": "Stakeholder",
+              "phonetic": "/ˈsteɪkhəʊldə/",
+              "arabicHint": "صاحب مصلحة / طرف معني",
+              "frenchHint": "Partie prenante",
+              "exampleSentence": "Brief key stakeholders on the updated launch schedule.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Softening modals (Would you mind / Could we)", "Concise active voice for emails"],
+          "communicativeFunctions": ["Writing clear follow-up emails", "Structuring STAR interview answers", "Leading status meetings"],
+          "learningSituations": [
+            {
+              "id": "pro-s1-sit-1",
+              "type": "integration",
+              "titleEn": "Client Delay Diplomatic Email",
+              "titleAr": "رسالة مهنية لطلب تمديد موعد تسليم",
+              "objectiveEn": "Write a calm, solutions-focused email proposing a revised deadline.",
+              "promptEn": "Draft a concise email informing a stakeholder of a 3-day schedule adjustment."
+            }
+          ],
+          "tasks": ["Tone calibration exercise", "Live interview/meeting roleplay prompt"],
+          "formativeAssessment": "Rubric check on tone, clarity, and grammatical accuracy.",
+          "listeningScript": {
+            "title": "Stakeholder Alignment Call",
+            "lines": [
+              { "speaker": "Project Lead", "text": "Thanks for joining. Let's align on the Q2 deliverable before we brief stakeholders." },
+              { "speaker": "Consultant", "text": "Could we adjust the QA milestone by two days? I will follow up with a concise summary right after this call." }
+            ]
+          },
+          "readingText": {
+            "title": "Executive Follow-Up Email",
+            "text": "Subject: Q2 Launch Schedule Alignment. Dear Karim, thank you for reviewing the updated deliverable timeline. To keep stakeholders aligned, would you mind confirming the revised QA sign-off by Wednesday? I will follow up tomorrow morning with a concise action summary.",
+            "wordCount": 41
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "pro-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What does the sender ask Karim to confirm by Wednesday?",
+              "promptAr": "ما الذي يطلب المرسل تأكيده بحلول الأربعاء؟",
+              "options": ["The revised QA sign-off", "A new marketing budget", "Office seating"],
+              "correctIndex": 0,
+              "explanationEn": "The email asks: 'would you mind confirming the revised QA sign-off by Wednesday?'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "pro-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ confirming the final figures before Friday's stakeholder briefing?",
+              "promptAr": "اختر الصيغة الدبلوماسية المهنية الصحيحة:",
+              "options": ["Would you mind", "Give me", "You must"],
+              "correctAnswer": "Would you mind"
+            },
+            {
+              "id": "pro-s1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word describes writing that is brief, clear, and free of filler?",
+              "promptAr": "أي مصطلح يعني الإيجاز والوضوح المهني؟",
+              "options": ["Concise", "Verbose", "Ambiguous"],
+              "correctAnswer": "Concise"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "levelId": "3am",
+  "cycle": "middle",
+  "code": "3AM",
+  "cefrRange": "A2-",
+  "examAlignment": "BEM Preparation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 3AM] Paste the official Algerian Ministry of National Education 3rd Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_3AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_3AM_WRITTEN_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Sample starter sequence included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "3am-seq-1",
+      "number": 1,
+      "titleEn": "Me, My Abilities, My Interests & My Personality",
+      "titleAr": "قدراتي واهتماماتي وشخصيتي",
+      "titleFr": "Mes capacités, mes intérêts et ma personnalité",
+      "theme": "Personality & Abilities",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "3am-seq-1-sec-1",
+          "titleEn": "Expressing Abilities and Personality Traits",
+          "titleAr": "التعبير عن القدرات وصفات الشخصية",
+          "titleFr": "Exprimer ses capacités et traits de caractère",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3am-w-creative",
+              "word": "Creative",
+              "phonetic": "/kriˈeɪtɪv/",
+              "arabicHint": "مبدع",
+              "frenchHint": "Créatif",
+              "exampleSentence": "She is creative and loves drawing.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-curious",
+              "word": "Curious",
+              "phonetic": "/ˈkjʊəriəs/",
+              "arabicHint": "فضولي / محب للمعرفة",
+              "frenchHint": "Curieux",
+              "exampleSentence": "Curious learners ask good questions.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3am-w-keen",
+              "word": "Keen on",
+              "phonetic": "/kiːn ɒn/",
+              "arabicHint": "شغوف بـ",
+              "frenchHint": "Passionné par",
+              "exampleSentence": "He is keen on robotics.",
+              "partOfSpeech": "expression"
+            },
+            {
+              "id": "3am-w-organize",
+              "word": "Organize",
+              "phonetic": "/ˈɔːɡənaɪz/",
+              "arabicHint": "ينظم",
+              "frenchHint": "Organiser",
+              "exampleSentence": "I can organize my study schedule.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3am-w-patient",
+              "word": "Patient",
+              "phonetic": "/ˈpeɪʃnt/",
+              "arabicHint": "صبور",
+              "frenchHint": "Patient",
+              "exampleSentence": "A good teammate stays patient.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Modal 'can / can't'", "Adjectives & prefixes (im-, un-, dis-)"],
+          "communicativeFunctions": ["Expressing ability and inability", "Describing personality"],
+          "learningSituations": [
+            {
+              "id": "3am-s1-sit-1",
+              "type": "integration",
+              "titleEn": "School Club Application",
+              "titleAr": "طلب الانضمام لنادٍ مدرسي",
+              "objectiveEn": "Write a short paragraph explaining your abilities and interests.",
+              "promptEn": "Apply for a school science club by describing 3 strengths."
+            }
+          ],
+          "tasks": ["Reading comprehension questions", "Written production: personal profile"],
+          "formativeAssessment": "BEM-style reading check + 6-sentence personal profile.",
+          "listeningScript": {
+            "title": "School Robotics Club",
+            "lines": [
+              { "speaker": "Coach", "text": "Why would you like to join our robotics club?" },
+              { "speaker": "Amine", "text": "I am curious and patient, and I am keen on building small machines. I can organize tasks well!" }
+            ]
+          },
+          "readingText": {
+            "title": "Profile of a Young Innovator",
+            "text": "Lina is a 3AM pupil who is creative and curious about technology. She is keen on robotics and can organize her study schedule carefully. Although coding can be challenging, she stays patient and helps classmates.",
+            "wordCount": 35
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3am-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is Lina keen on?",
+              "promptAr": "بماذا تهتم لينا؟",
+              "options": ["Robotics", "Cooking", "Singing"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'She is keen on robotics'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "He is keen ___ science and robotics.",
+              "promptAr": "اختر حرف الجر المناسب بعد keen:",
+              "options": ["on", "at", "in"],
+              "correctAnswer": "on"
+            },
+            {
+              "id": "3am-s1-p2",
+              "kind": "meaning",
+              "promptEn": "What is the opposite prefix of 'patient'?",
+              "promptAr": "ما البادئة الصحيحة لتكوين عكس patient؟",
+              "options": ["impatient", "unpatient", "dispatient"],
+              "correctAnswer": "impatient"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "levelId": "1as",
+  "cycle": "secondary",
+  "code": "1AS",
+  "cefrRange": "A2+ / B1-",
+  "examAlignment": "Secondary Foundation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 1AS] Paste the official Algerian Ministry of National Education 1st Year Secondary English syllabus units and streams here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_1AS_INTERACTIVE_COMPETENCY_HERE",
+      "PASTE_1AS_INTERPRETIVE_COMPETENCY_HERE",
+      "PASTE_1AS_PRODUCTIVE_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Sample starter unit included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "1as-seq-1",
+      "number": 1,
+      "titleEn": "Getting Through: Communication & Digital Etiquette",
+      "titleAr": "التواصل وآداب التكنولوجيا",
+      "titleFr": "Communication et étiquette numérique",
+      "theme": "Communication & Study Skills",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "1as-seq-1-sec-1",
+          "titleEn": "Formal & Informal Messages",
+          "titleAr": "الرسائل الرسمية وغير الرسمية",
+          "titleFr": "Messages formels et informels",
+          "focusSkills": ["reading", "writing", "speaking", "listening"],
+          "maxNewWords": 8,
+          "vocabulary": [
+            {
+              "id": "1as-w-correspond",
+              "word": "Correspond",
+              "phonetic": "/ˌkɒrəˈspɒnd/",
+              "arabicHint": "يتراسل",
+              "frenchHint": "Correspondre",
+              "exampleSentence": "Students correspond with peers via email.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1as-w-purpose",
+              "word": "Purpose",
+              "phonetic": "/ˈpɜːpəs/",
+              "arabicHint": "غرض / هدف",
+              "frenchHint": "Objectif",
+              "exampleSentence": "State the purpose of your message clearly.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-register",
+              "word": "Register",
+              "phonetic": "/ˈredʒɪstə/",
+              "arabicHint": "مستوى اللغة (رسمي/غير رسمي)",
+              "frenchHint": "Registre",
+              "exampleSentence": "Use a polite register when writing to a teacher.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1as-w-attach",
+              "word": "Attach",
+              "phonetic": "/əˈtætʃ/",
+              "arabicHint": "يرفق",
+              "frenchHint": "Joindre",
+              "exampleSentence": "Please attach your project summary.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1as-w-reliable",
+              "word": "Reliable",
+              "phonetic": "/rɪˈlaɪəbl/",
+              "arabicHint": "موثوق",
+              "frenchHint": "Fiable",
+              "exampleSentence": "Always check reliable sources before citing data.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Purpose clauses (in order to / so as to)", "Frequency & modal politeness"],
+          "communicativeFunctions": ["Drafting formal emails", "Analyzing audience and tone"],
+          "learningSituations": [
+            {
+              "id": "1as-s1-sit-1",
+              "type": "integration",
+              "titleEn": "Project Inquiry Letter",
+              "titleAr": "رسالة استفسار لمشروع علمي",
+              "objectiveEn": "Write a structured formal email requesting information.",
+              "promptEn": "Draft a formal email to your school library asking for research books."
+            }
+          ],
+          "tasks": ["Text analysis of formal vs. informal emails", "Guided essay outline"],
+          "formativeAssessment": "Reading analysis + formal email composition.",
+          "listeningScript": {
+            "title": "Digital Etiquette Discussion",
+            "lines": [
+              { "speaker": "Teacher", "text": "When you correspond with a school partner, always state your purpose clearly in the subject line." },
+              { "speaker": "Student", "text": "And should we use a formal register and check reliable sources before attaching data?" },
+              { "speaker": "Teacher", "text": "Yes, exactly. Polite register builds clarity and trust." }
+            ]
+          },
+          "readingText": {
+            "title": "Writing a Purposeful Inquiry Email",
+            "text": "When high school learners correspond with institutions or international peers, choosing the right register is essential. A formal email begins with a clear subject line stating the purpose of the message. Writers should attach only relevant documents and verify reliable sources before citing statistics.",
+            "wordCount": 46
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1as-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is the main rule highlighted for formal emails?",
+              "promptAr": "ما القاعدة الأساسية للبريد الرسمي في النص؟",
+              "options": ["Use an appropriate register and state your purpose clearly", "Write without a subject line", "Use slang with institutions"],
+              "correctIndex": 0,
+              "explanationEn": "The text emphasizes choosing the right register and stating the purpose clearly."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "I am writing ___ request reference books for our science project.",
+              "promptAr": "اختر عبارة الغرض المناسبة:",
+              "options": ["in order to", "so as", "because of"],
+              "correctAnswer": "in order to"
+            },
+            {
+              "id": "1as-s1-p2",
+              "kind": "meaning",
+              "promptEn": "Which adjective describes a source you can trust?",
+              "promptAr": "ما الصفة التي تعني 'موثوق'؟",
+              "options": ["Reliable", "Informal", "Purpose"],
+              "correctAnswer": "Reliable"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

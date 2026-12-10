@@ -1,0 +1,158 @@
+{
+  "levelId": "1am",
+  "cycle": "middle",
+  "code": "1AM",
+  "cefrRange": "A1",
+  "examAlignment": "BEM Foundation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 1AM] Paste the official Algerian Ministry of National Education 1st Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_1AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_1AM_INTERPRETATION_COMPETENCY_HERE",
+      "PASTE_1AM_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Sample starter sequence included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "1am-seq-1",
+      "number": 1,
+      "titleEn": "Me and My Friends",
+      "titleAr": "أنا وأصدقائي",
+      "titleFr": "Moi et mes amis",
+      "theme": "Identity & Introductions",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "1am-seq-1-sec-1",
+          "titleEn": "Introducing Myself and My Country",
+          "titleAr": "تقديم نفسي ووطني",
+          "titleFr": "Me présenter et présenter mon pays",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "1am-w-name",
+              "word": "Name",
+              "phonetic": "/neɪm/",
+              "arabicHint": "اسم",
+              "frenchHint": "Nom",
+              "exampleSentence": "My name is Yacine.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-age",
+              "word": "Age",
+              "phonetic": "/eɪdʒ/",
+              "arabicHint": "عمر",
+              "frenchHint": "Âge",
+              "exampleSentence": "I am eleven years old.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-country",
+              "word": "Country",
+              "phonetic": "/ˈkʌntri/",
+              "arabicHint": "بلد",
+              "frenchHint": "Pays",
+              "exampleSentence": "Algeria is my country.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-city",
+              "word": "City",
+              "phonetic": "/ˈsɪti/",
+              "arabicHint": "مدينة",
+              "frenchHint": "Ville",
+              "exampleSentence": "I live in a big city.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "1am-w-live",
+              "word": "Live",
+              "phonetic": "/lɪv/",
+              "arabicHint": "يسكن / يعيش",
+              "frenchHint": "Habiter",
+              "exampleSentence": "I live in Oran.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "1am-w-pupil",
+              "word": "Pupil",
+              "phonetic": "/ˈpjuːpl/",
+              "arabicHint": "تلميذ",
+              "frenchHint": "Élève",
+              "exampleSentence": "I am a middle school pupil.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Verb 'to be' (am / is / are)", "Subject pronouns (I, he, she)"],
+          "communicativeFunctions": ["Introducing oneself", "Asking about name, age, and hometown"],
+          "learningSituations": [
+            {
+              "id": "1am-s1-sit-1",
+              "type": "initial",
+              "titleEn": "Penpal Welcome Message",
+              "titleAr": "رسالة ترحيب لصديق مراسلة",
+              "objectiveEn": "Write a short 4-line self-introduction.",
+              "promptEn": "Write a short profile card to introduce yourself to a new friend."
+            }
+          ],
+          "tasks": ["Read a short dialogue and complete an ID card", "Write 4 sentences about yourself"],
+          "formativeAssessment": "Short reading comprehension + guided profile paragraph.",
+          "listeningScript": {
+            "title": "New Classmates in Oran",
+            "lines": [
+              { "speaker": "Yacine", "text": "Hello! My name is Yacine. I am eleven years old and I am a pupil in Oran." },
+              { "speaker": "Anes", "text": "Nice to meet you, Yacine! I live in Algiers. Algeria is a wonderful country." }
+            ]
+          },
+          "readingText": {
+            "title": "My Profile Card",
+            "text": "Hello e-pal! My name is Yacine. I am 11 years old. I am a 1AM middle school pupil. I live in Oran, a big sunny city in the west of Algeria. I speak Arabic, English and French.",
+            "wordCount": 37
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "1am-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is the purpose of Yacine's text?",
+              "promptAr": "ما الهدف من نص ياسين؟",
+              "options": ["Introducing himself to an e-pal", "Describing his school subjects", "Talking about a trip"],
+              "correctIndex": 0,
+              "explanationEn": "Yacine shares his name, age, city, and languages to introduce himself."
+            },
+            {
+              "id": "1am-s1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where does Yacine live?",
+              "promptAr": "أين يسكن ياسين؟",
+              "options": ["Oran", "Setif", "Constantine"],
+              "correctIndex": 0,
+              "explanationEn": "The profile says: 'I live in Oran'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "1am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "I ___ eleven years old and I live in Oran.",
+              "promptAr": "أكمل الجملة بالفعل المناسب:",
+              "options": ["am", "is", "are"],
+              "correctAnswer": "am"
+            },
+            {
+              "id": "1am-s1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: is / my / Algeria / country.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["Algeria is my country.", "My country Algeria is.", "Is Algeria country my."],
+              "correctAnswer": "Algeria is my country."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

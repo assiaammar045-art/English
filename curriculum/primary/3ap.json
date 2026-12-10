@@ -1,0 +1,1643 @@
+{
+  "levelId": "3ap",
+  "cycle": "primary",
+  "code": "3AP",
+  "cefrRange": "Pre-A1",
+  "globalCompetence": "Interact orally, comprehend oral messages and identify the meaning of words, decode symbols, read simple messages (~30 words) and write letters, words and simple sentences (sizing, spacing, alignment).",
+  "projectTitle": "My Pictionary",
+  "officialSyllabusPlaceholder": {
+    "status": "OFFICIAL_CNP_GUIDE_2023",
+    "pasteOfficialSyllabusHere": "Aligned with the Official Didactic Guide of English Key Stage 1 (Year 3 Primary Education, CNP / Algerian Ministry of National Education, 2023).",
+    "targetCompetenciesPlaceholder": [
+      "Interact orally in simple everyday situations (greetings, family, school, home, toys, pets, birthday)",
+      "Comprehend short oral messages and identify familiar word meanings",
+      "Decode letter sounds (phonemic awareness & CVC phonics) and read ~30-word simple messages",
+      "Copy and write script letters by stroke families (lowercase & uppercase) with proper sizing and spacing"
+    ],
+    "officialReferenceNote": "Official Year 3 Primary sequences (Seq 1–6, 12 sections) sourced from CNP Didactic Guide Key Stage 1 (2023)."
+  },
+  "sequences": [
+    {
+      "id": "3ap-seq-1",
+      "number": 1,
+      "titleEn": "Family & Friends",
+      "titleAr": "العائلة والأصدقاء",
+      "titleFr": "Famille et amis",
+      "theme": "Family & Friends",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-1-sec-1",
+          "titleEn": "Family",
+          "titleAr": "عائلتي",
+          "titleFr": "Ma famille",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-parents",
+              "word": "Parents",
+              "phonetic": "/ˈpeərənts/",
+              "arabicHint": "الوالدان",
+              "frenchHint": "Parents",
+              "exampleSentence": "These are my parents.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👨‍👩‍👧‍👦"
+            },
+            {
+              "id": "3ap-w-father",
+              "word": "Father / Dad",
+              "phonetic": "/ˈfɑːðə/",
+              "arabicHint": "الأب / أبي",
+              "frenchHint": "Père / Papa",
+              "exampleSentence": "It is my father.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👨"
+            },
+            {
+              "id": "3ap-w-mother",
+              "word": "Mother / Mum",
+              "phonetic": "/ˈmʌðə/",
+              "arabicHint": "الأم / أمي",
+              "frenchHint": "Mère / Maman",
+              "exampleSentence": "It is my mother.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👩"
+            },
+            {
+              "id": "3ap-w-brother",
+              "word": "Brother",
+              "phonetic": "/ˈbrʌðə/",
+              "arabicHint": "الأخ",
+              "frenchHint": "Frère",
+              "exampleSentence": "His name is Samir. He is my brother.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👦"
+            },
+            {
+              "id": "3ap-w-sister",
+              "word": "Sister",
+              "phonetic": "/ˈsɪstə/",
+              "arabicHint": "الأخت",
+              "frenchHint": "Sœur",
+              "exampleSentence": "Her name is Meriem. She is my sister.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👧"
+            },
+            {
+              "id": "3ap-w-grandfather",
+              "word": "Grandfather",
+              "phonetic": "/ˈɡrænfɑːðə/",
+              "arabicHint": "الجد",
+              "frenchHint": "Grand-père",
+              "exampleSentence": "My grandfather is kind.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👴"
+            },
+            {
+              "id": "3ap-w-grandmother",
+              "word": "Grandmother",
+              "phonetic": "/ˈɡrænmʌðə/",
+              "arabicHint": "الجدة",
+              "frenchHint": "Grand-mère",
+              "exampleSentence": "My grandmother loves flowers.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👵"
+            }
+          ],
+          "grammarFocus": ["Who is it? It's my...", "What's his / her name? His / Her name is..."],
+          "communicativeFunctions": ["Introducing family members", "Asking who someone is"],
+          "phonicsFocus": {
+            "targetSounds": ["Consonant & vowel letter names"],
+            "examples": ["i, j, l, t, u"],
+            "note": "Listen and recognize initial sounds in dad, mum, sister."
+          },
+          "handwritingNote": "Stroke Family 1 lowercase: i, j, l, t, u (script writing on lined guides).",
+          "listeningScript": {
+            "title": "Meet Meriem's Family",
+            "lines": [
+              { "speaker": "Lina", "text": "Hello Meriem! Who is it?" },
+              { "speaker": "Meriem", "text": "It is my mother. Her name is Nadia." },
+              { "speaker": "Lina", "text": "And who is that boy?" },
+              { "speaker": "Meriem", "text": "It is my brother. His name is Karim." }
+            ]
+          },
+          "readingText": {
+            "title": "My Happy Family",
+            "text": "Hello! I am Meriem. This is my father and my mother. My brother is Karim and my sister is Lina. I love my grandparents too.",
+            "wordCount": 25
+          },
+          "communicativeSituation": [
+            "Who is it? It's my father.",
+            "What's his name? His name is Karim."
+          ],
+          "learningSituations": [
+            {
+              "id": "3ap-s1-1-sit",
+              "type": "initial",
+              "titleEn": "Family Photo Corner",
+              "titleAr": "ركن صور العائلة",
+              "objectiveEn": "Point to family members and say 'It is my...'.",
+              "promptEn": "Show a family picture and say who each person is."
+            }
+          ],
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s1-1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is Meriem talking about?",
+              "promptAr": "عمّن تتحدث مريم؟",
+              "options": ["Her family", "Her toys", "Her pets"],
+              "correctIndex": 0,
+              "explanationEn": "Meriem introduces her mother, father, brother, sister, and grandparents."
+            },
+            {
+              "id": "3ap-s1-1-q2",
+              "skill": "specific_detail",
+              "promptEn": "What is her brother's name?",
+              "promptAr": "ما اسم أخيها؟",
+              "options": ["Karim", "Nadia", "Lina"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'My brother is Karim'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s1-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Who is it? ___ is my mother.",
+              "promptAr": "اختر الكلمة المناسبة لإكمال الجملة:",
+              "options": ["It", "Red", "Six"],
+              "correctAnswer": "It"
+            },
+            {
+              "id": "3ap-s1-1-p2",
+              "kind": "meaning",
+              "promptEn": "What is ___ name? His name is Karim.",
+              "promptAr": "نسأل عن اسم الولد بـ:",
+              "options": ["his", "her", "it"],
+              "correctAnswer": "his"
+            },
+            {
+              "id": "3ap-s1-1-p3",
+              "kind": "word_order",
+              "promptEn": "Order the words: my / It / is / sister.",
+              "promptAr": "رتّب الكلمات لتكوين جملة صحيحة:",
+              "options": ["It is my sister.", "My is It sister.", "Sister is my It."],
+              "correctAnswer": "It is my sister."
+            }
+          ],
+          "tasks": ["Listen and point to the family member", "Write lowercase i, j, l, t, u"],
+          "formativeAssessment": "Oral check: answer 'Who is it?' using 'It is my...'."
+        },
+        {
+          "id": "3ap-seq-1-sec-2",
+          "titleEn": "Friends",
+          "titleAr": "الأصدقاء",
+          "titleFr": "Les amis",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "3ap-w-friend",
+              "word": "Friend",
+              "phonetic": "/frend/",
+              "arabicHint": "صديق",
+              "frenchHint": "Ami",
+              "exampleSentence": "Ali is my friend.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🤝"
+            },
+            {
+              "id": "3ap-w-hello",
+              "word": "Hello / Hi",
+              "phonetic": "/həˈləʊ/",
+              "arabicHint": "مرحباً",
+              "frenchHint": "Bonjour / Salut",
+              "exampleSentence": "Hello! My name is Ali.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "👋"
+            },
+            {
+              "id": "3ap-w-six",
+              "word": "Six",
+              "phonetic": "/sɪks/",
+              "arabicHint": "ستة (6)",
+              "frenchHint": "Six",
+              "exampleSentence": "I have six pencils.",
+              "partOfSpeech": "number",
+              "visualEmoji": "6️⃣"
+            },
+            {
+              "id": "3ap-w-eight",
+              "word": "Eight",
+              "phonetic": "/eɪt/",
+              "arabicHint": "ثمانية (8)",
+              "frenchHint": "Huit",
+              "exampleSentence": "I am eight years old.",
+              "partOfSpeech": "number",
+              "visualEmoji": "8️⃣"
+            },
+            {
+              "id": "3ap-w-ten",
+              "word": "Ten",
+              "phonetic": "/ten/",
+              "arabicHint": "عشرة (10)",
+              "frenchHint": "Dix",
+              "exampleSentence": "Count from zero to ten!",
+              "partOfSpeech": "number",
+              "visualEmoji": "🔟"
+            },
+            {
+              "id": "3ap-w-live",
+              "word": "Live",
+              "phonetic": "/lɪv/",
+              "arabicHint": "أعيش / أسكن",
+              "frenchHint": "Habiter",
+              "exampleSentence": "I live in Algiers and I speak Arabic.",
+              "partOfSpeech": "verb",
+              "visualEmoji": "🏠"
+            }
+          ],
+          "grammarFocus": ["My name's...", "I am (8).", "I live in... / I speak...", "How old are you?"],
+          "communicativeFunctions": ["Greeting friends", "Saying age (0–10), city, and languages"],
+          "phonicsFocus": {
+            "targetSounds": ["/ɪ/ spelt 'i'"],
+            "examples": ["in", "six", "live", "sister"],
+            "note": "Short /ɪ/ sound spelt 'i'."
+          },
+          "handwritingNote": "Stroke Family 1 uppercase: I, J, L, T, U. Remember: pronoun 'I' is always capital!",
+          "listeningScript": {
+            "title": "New Friends at School",
+            "lines": [
+              { "speaker": "Ali", "text": "Hello! My name is Ali. I am eight. What is your name?" },
+              { "speaker": "Sara", "text": "Hi Ali! I am Sara. I am eight too. I live in Oran." },
+              { "speaker": "Ali", "text": "Nice to meet you, Sara! I speak Arabic and English." }
+            ]
+          },
+          "readingText": {
+            "title": "My Friend Ali",
+            "text": "Hello! My name is Ali. I am eight. I live in Batna. I speak Arabic and English. Sara is my mate.",
+            "wordCount": 21
+          },
+          "communicativeSituation": [
+            "How old are you? I am eight.",
+            "I live in Setif. I speak Arabic."
+          ],
+          "learningSituations": [
+            {
+              "id": "3ap-s1-2-sit",
+              "type": "integration",
+              "titleEn": "Meet a New Friend",
+              "titleAr": "التعارف مع صديق جديد",
+              "objectiveEn": "Greet a friend, say your name and age (0–10).",
+              "promptEn": "Say Hello, your name, and your age!"
+            }
+          ],
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s1-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "How old is Ali?",
+              "promptAr": "كم عمر علي؟",
+              "options": ["Eight", "Six", "Ten"],
+              "correctIndex": 0,
+              "explanationEn": "Ali says: 'I am eight.'"
+            },
+            {
+              "id": "3ap-s1-2-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where does Ali live?",
+              "promptAr": "أين يسكن علي؟",
+              "options": ["Batna", "Oran", "Algiers"],
+              "correctIndex": 0,
+              "explanationEn": "The story says: 'I live in Batna.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s1-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "How old are you? ___ am eight.",
+              "promptAr": "تذكّر أن الضمير I يُكتب دائماً بحرف كبير:",
+              "options": ["I", "i", "My"],
+              "correctAnswer": "I"
+            },
+            {
+              "id": "3ap-s1-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ɪ/ sound like 'six'?",
+              "promptAr": "أي كلمة فيها نفس صوت الحرف i في كلمة six؟",
+              "options": ["live", "hello", "dad"],
+              "correctAnswer": "live"
+            }
+          ],
+          "tasks": ["Count 0 to 10 aloud", "Write uppercase I, J, L, T, U"],
+          "formativeAssessment": "Roleplay: greet a friend and say your name and age."
+        }
+      ]
+    },
+    {
+      "id": "3ap-seq-2",
+      "number": 2,
+      "titleEn": "School",
+      "titleAr": "المدرسة",
+      "titleFr": "L'école",
+      "theme": "School Objects, Colors & Subjects",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-2-sec-1",
+          "titleEn": "School Objects & Colors",
+          "titleAr": "أدوات المدرسة والألوان",
+          "titleFr": "Fournitures scolaires et couleurs",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-bag",
+              "word": "School bag",
+              "phonetic": "/skuːl bæɡ/",
+              "arabicHint": "محفظة",
+              "frenchHint": "Cartable",
+              "exampleSentence": "My school bag is blue.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎒"
+            },
+            {
+              "id": "3ap-w-book",
+              "word": "Book",
+              "phonetic": "/bʊk/",
+              "arabicHint": "كتاب",
+              "frenchHint": "Livre",
+              "exampleSentence": "It is a red book.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📖"
+            },
+            {
+              "id": "3ap-w-pen",
+              "word": "Pen",
+              "phonetic": "/pen/",
+              "arabicHint": "قلم حبر",
+              "frenchHint": "Stylo",
+              "exampleSentence": "The pen is on the table.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🖊️"
+            },
+            {
+              "id": "3ap-w-pencil",
+              "word": "Pencil",
+              "phonetic": "/ˈpensl/",
+              "arabicHint": "قلم رصاص",
+              "frenchHint": "Crayon",
+              "exampleSentence": "It is a yellow pencil.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "✏️"
+            },
+            {
+              "id": "3ap-w-eraser",
+              "word": "Eraser",
+              "phonetic": "/ɪˈreɪzə/",
+              "arabicHint": "ممحاة",
+              "frenchHint": "Gomme",
+              "exampleSentence": "It is an eraser.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🩹"
+            },
+            {
+              "id": "3ap-w-table",
+              "word": "Table",
+              "phonetic": "/ˈteɪbl/",
+              "arabicHint": "طاولة",
+              "frenchHint": "Table",
+              "exampleSentence": "The book is on the table.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🪑"
+            },
+            {
+              "id": "3ap-w-green",
+              "word": "Green",
+              "phonetic": "/ɡriːn/",
+              "arabicHint": "أخضر",
+              "frenchHint": "Vert",
+              "exampleSentence": "My crayon is green.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🟢"
+            }
+          ],
+          "grammarFocus": ["What's this? It's a / an...", "Where's...? It's in / on / under...", "What colour is...?"],
+          "communicativeFunctions": ["Naming school objects & colors (black, white, blue, green, red, yellow, brown)", "Locating objects"],
+          "phonicsFocus": {
+            "targetSounds": ["Initial /b/, /p/, /t/"],
+            "examples": ["bag", "book", "pen", "table"],
+            "note": "Match school words with their first letter."
+          },
+          "handwritingNote": "Stroke Family 2 lowercase: b, h, k, m.",
+          "listeningScript": {
+            "title": "Where Is My Pencil?",
+            "lines": [
+              { "speaker": "Amine", "text": "Where is my yellow pencil?" },
+              { "speaker": "Lina", "text": "Look! It is under the chair." },
+              { "speaker": "Amine", "text": "And what is this?" },
+              { "speaker": "Lina", "text": "It is an eraser. It is white." }
+            ]
+          },
+          "readingText": {
+            "title": "In My Bag",
+            "text": "I have a blue bag. In my bag, there is a red book, a green crayon, a black pen and an eraser.",
+            "wordCount": 22
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s2-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What color is the bag?",
+              "promptAr": "ما لون المحفظة؟",
+              "options": ["Blue", "Red", "Green"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'I have a blue bag.'"
+            },
+            {
+              "id": "3ap-s2-1-q2",
+              "skill": "specific_detail",
+              "promptEn": "Where is the yellow pencil in the dialogue?",
+              "promptAr": "أين يوجد القلم الأصفر؟",
+              "options": ["Under the chair", "In the bag", "On the table"],
+              "correctIndex": 0,
+              "explanationEn": "Lina says: 'It is under the chair.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s2-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "What's this? It is ___ eraser.",
+              "promptAr": "نستعمل an قبل الكلمة التي تبدأ بصوت متحرك مثل eraser:",
+              "options": ["an", "a", "in"],
+              "correctAnswer": "an"
+            },
+            {
+              "id": "3ap-s2-1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: is / The book / on / the table.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["The book is on the table.", "On the book is the table.", "The table on is book."],
+              "correctAnswer": "The book is on the table."
+            }
+          ],
+          "tasks": ["Point and name 5 objects in your bag", "Write lowercase b, h, k, m"],
+          "formativeAssessment": "Name an object, its color, and where it is (in/on/under)."
+        },
+        {
+          "id": "3ap-seq-2-sec-2",
+          "titleEn": "School Subjects & Days",
+          "titleAr": "المواد الدراسية والأيام",
+          "titleFr": "Matières scolaires et jours",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "3ap-w-arabic",
+              "word": "Arabic",
+              "phonetic": "/ˈærəbɪk/",
+              "arabicHint": "اللغة العربية",
+              "frenchHint": "Arabe",
+              "exampleSentence": "I have Arabic on Sunday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📘"
+            },
+            {
+              "id": "3ap-w-english",
+              "word": "English",
+              "phonetic": "/ˈɪŋɡlɪʃ/",
+              "arabicHint": "اللغة الإنجليزية",
+              "frenchHint": "Anglais",
+              "exampleSentence": "I have English on Monday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🗣️"
+            },
+            {
+              "id": "3ap-w-maths",
+              "word": "Maths",
+              "phonetic": "/mæθs/",
+              "arabicHint": "الرياضيات",
+              "frenchHint": "Maths",
+              "exampleSentence": "We have Maths on Tuesday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "➗"
+            },
+            {
+              "id": "3ap-w-sunday",
+              "word": "Sunday",
+              "phonetic": "/ˈsʌndeɪ/",
+              "arabicHint": "الأحد",
+              "frenchHint": "Dimanche",
+              "exampleSentence": "School starts on Sunday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📅"
+            },
+            {
+              "id": "3ap-w-monday",
+              "word": "Monday",
+              "phonetic": "/ˈmʌndeɪ/",
+              "arabicHint": "الاثنين",
+              "frenchHint": "Lundi",
+              "exampleSentence": "I have English on Monday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🗓️"
+            },
+            {
+              "id": "3ap-w-under",
+              "word": "Under",
+              "phonetic": "/ˈʌndə/",
+              "arabicHint": "تحت",
+              "frenchHint": "Sous",
+              "exampleSentence": "The ball is under the desk.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "⬇️"
+            }
+          ],
+          "grammarFocus": ["When do you have (Maths)?", "I have (English) on (Monday)."],
+          "communicativeFunctions": ["Talking about school subjects and days of the week"],
+          "phonicsFocus": {
+            "targetSounds": ["/ʌ/ spelt 'u'"],
+            "examples": ["under", "number", "mum", "Sunday"],
+            "note": "Short /ʌ/ sound spelt 'u'."
+          },
+          "handwritingNote": "Stroke Family 2 uppercase: B, H, K, M. Days of the week always start with a capital letter.",
+          "listeningScript": {
+            "title": "My Weekly Timetable",
+            "lines": [
+              { "speaker": "Teacher", "text": "When do you have English, Yasmine?" },
+              { "speaker": "Yasmine", "text": "I have English on Monday and Wednesday." },
+              { "speaker": "Teacher", "text": "And when do you have Maths?" },
+              { "speaker": "Yasmine", "text": "I have Maths on Sunday and Tuesday." }
+            ]
+          },
+          "readingText": {
+            "title": "My School Week",
+            "text": "On Sunday, I have Arabic and Maths. On Monday, I have English. I love my school!",
+            "wordCount": 16
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s2-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "When does the pupil have English?",
+              "promptAr": "متى يدرس التلميذ الإنجليزية؟",
+              "options": ["On Monday", "On Friday", "On Saturday"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'On Monday, I have English.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s2-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "I have Maths ___ Sunday.",
+              "promptAr": "نستعمل حرف الجر المناسب قبل أيام الأسبوع:",
+              "options": ["on", "in", "under"],
+              "correctAnswer": "on"
+            },
+            {
+              "id": "3ap-s2-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ʌ/ sound like 'under'?",
+              "promptAr": "اختر الكلمة التي تحوي نفس صوت الحرف u في كلمة under:",
+              "options": ["number", "pen", "book"],
+              "correctAnswer": "number"
+            }
+          ],
+          "tasks": ["Sing the days of the week", "Write uppercase B, H, K, M"],
+          "formativeAssessment": "Pause 1 review: ask and answer 'When do you have English?'."
+        }
+      ]
+    },
+    {
+      "id": "3ap-seq-3",
+      "number": 3,
+      "titleEn": "Home",
+      "titleAr": "البيت",
+      "titleFr": "La maison",
+      "theme": "Rooms & Locating Places in a House",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-3-sec-1",
+          "titleEn": "Describing a House",
+          "titleAr": "وصف البيت والغرف",
+          "titleFr": "Décrire une maison",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-home",
+              "word": "Home / House",
+              "phonetic": "/həʊm/",
+              "arabicHint": "بيت / منزل",
+              "frenchHint": "Maison",
+              "exampleSentence": "Welcome to my home!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🏡"
+            },
+            {
+              "id": "3ap-w-bedroom",
+              "word": "Bedroom",
+              "phonetic": "/ˈbedruːm/",
+              "arabicHint": "غرفة النوم",
+              "frenchHint": "Chambre",
+              "exampleSentence": "There are two bedrooms in my flat.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🛏️"
+            },
+            {
+              "id": "3ap-w-kitchen",
+              "word": "Kitchen",
+              "phonetic": "/ˈkɪtʃɪn/",
+              "arabicHint": "مطبخ",
+              "frenchHint": "Cuisine",
+              "exampleSentence": "There is a nice kitchen.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🍳"
+            },
+            {
+              "id": "3ap-w-livingroom",
+              "word": "Living room",
+              "phonetic": "/ˈlɪvɪŋ ruːm/",
+              "arabicHint": "غرفة الجلوس",
+              "frenchHint": "Salon",
+              "exampleSentence": "My family sits in the living room.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🛋️"
+            },
+            {
+              "id": "3ap-w-diningroom",
+              "word": "Dining room",
+              "phonetic": "/ˈdaɪnɪŋ ruːm/",
+              "arabicHint": "غرفة الطعام",
+              "frenchHint": "Salle à manger",
+              "exampleSentence": "We eat in the dining room.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🍽️"
+            },
+            {
+              "id": "3ap-w-bathroom",
+              "word": "Bathroom",
+              "phonetic": "/ˈbɑːθruːm/",
+              "arabicHint": "حمّام",
+              "frenchHint": "Salle de bain",
+              "exampleSentence": "There is a bathroom.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🛁"
+            }
+          ],
+          "grammarFocus": ["In my house/flat, there is a...", "There are two bedrooms.", "Is there a...? Yes, there is."],
+          "communicativeFunctions": ["Naming rooms in a house", "Saying what is in a house"],
+          "phonicsFocus": {
+            "targetSounds": ["Consonants n, p, r"],
+            "examples": ["room", "pen", "name"],
+            "note": "Hear beginning sounds in room and kitchen."
+          },
+          "handwritingNote": "Stroke Family 2 lowercase: n, p, r.",
+          "listeningScript": {
+            "title": "Inside Omar's Flat",
+            "lines": [
+              { "speaker": "Omar", "text": "In my flat, there is a living room, a kitchen and a bathroom." },
+              { "speaker": "Friend", "text": "Is there a dining room?" },
+              { "speaker": "Omar", "text": "Yes, there is. And there are two bedrooms." }
+            ]
+          },
+          "readingText": {
+            "title": "Our House",
+            "text": "In my house, there is one kitchen, one living room and one bathroom. There are three bedrooms. I like my bedroom.",
+            "wordCount": 22
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s3-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "How many bedrooms are there in the house?",
+              "promptAr": "كم عدد غرف النوم في البيت؟",
+              "options": ["Three", "One", "Two"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'There are three bedrooms.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s3-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "In my house, ___ a kitchen.",
+              "promptAr": "للمفرد نستعمل:",
+              "options": ["there is", "there are", "is it"],
+              "correctAnswer": "there is"
+            },
+            {
+              "id": "3ap-s3-1-p2",
+              "kind": "gap_fill",
+              "promptEn": "___ two bedrooms in my flat.",
+              "promptAr": "للجمع نستعمل:",
+              "options": ["There are", "There is", "He is"],
+              "correctAnswer": "There are"
+            }
+          ],
+          "tasks": ["Point to rooms on a house plan", "Write lowercase n, p, r"],
+          "formativeAssessment": "Say two sentences about your home using 'there is' and 'there are'."
+        },
+        {
+          "id": "3ap-seq-3-sec-2",
+          "titleEn": "Locating Rooms in a House",
+          "titleAr": "تحديد مواقع الغرف",
+          "titleFr": "Situer les pièces de la maison",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3ap-w-next-to",
+              "word": "Next to",
+              "phonetic": "/nekst tuː/",
+              "arabicHint": "بجانب",
+              "frenchHint": "À côté de",
+              "exampleSentence": "The kitchen is next to the dining room.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "➡️"
+            },
+            {
+              "id": "3ap-w-opposite",
+              "word": "Opposite",
+              "phonetic": "/ˈɒpəzɪt/",
+              "arabicHint": "مقابل",
+              "frenchHint": "En face de",
+              "exampleSentence": "The bathroom is opposite the bedroom.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "↔️"
+            },
+            {
+              "id": "3ap-w-where",
+              "word": "Where",
+              "phonetic": "/weə/",
+              "arabicHint": "أين",
+              "frenchHint": "Où",
+              "exampleSentence": "Where is Ali? He is in the kitchen.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "❓"
+            },
+            {
+              "id": "3ap-w-he",
+              "word": "He",
+              "phonetic": "/hiː/",
+              "arabicHint": "هو",
+              "frenchHint": "Il",
+              "exampleSentence": "He is in the living room.",
+              "partOfSpeech": "pronoun",
+              "visualEmoji": "👦"
+            },
+            {
+              "id": "3ap-w-she",
+              "word": "She",
+              "phonetic": "/ʃiː/",
+              "arabicHint": "هي",
+              "frenchHint": "Elle",
+              "exampleSentence": "She is in her bedroom.",
+              "partOfSpeech": "pronoun",
+              "visualEmoji": "👧"
+            }
+          ],
+          "grammarFocus": ["Where is Ali? He is in the kitchen.", "Where's the kitchen? It's next to / opposite..."],
+          "communicativeFunctions": ["Asking and telling where a person or room is"],
+          "phonicsFocus": {
+            "targetSounds": ["/p/ vs /b/"],
+            "examples": ["pen / Ben", "pet / bed"],
+            "note": "Hear the puff of air in /p/ (pen) versus /b/ (Ben)."
+          },
+          "handwritingNote": "Stroke Family 2 uppercase: N, P, R.",
+          "listeningScript": {
+            "title": "Where Is Everyone?",
+            "lines": [
+              { "speaker": "Mum", "text": "Where is Ali?" },
+              { "speaker": "Sister", "text": "He is in the kitchen." },
+              { "speaker": "Mum", "text": "Where is the dining room?" },
+              { "speaker": "Sister", "text": "It is next to the kitchen, opposite the living room." }
+            ]
+          },
+          "readingText": {
+            "title": "Finding Rooms",
+            "text": "Where is the kitchen? It is next to the dining room. Where is the bathroom? It is opposite my bedroom.",
+            "wordCount": 20
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s3-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "Where is the kitchen?",
+              "promptAr": "أين يقع المطبخ؟",
+              "options": ["Next to the dining room", "Next to the bathroom", "Under the table"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'It is next to the dining room.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s3-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "Where is Ali? ___ is in the living room.",
+              "promptAr": "نستعمل الضمير المناسب لعلي:",
+              "options": ["He", "She", "It"],
+              "correctAnswer": "He"
+            },
+            {
+              "id": "3ap-s3-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word starts with /p/ like 'pen'?",
+              "promptAr": "أي كلمة تبدأ بالصوت /p/ مثل pen؟",
+              "options": ["parents", "brother", "bag"],
+              "correctAnswer": "parents"
+            }
+          ],
+          "tasks": ["Spot /p/ vs /b/ minimal pairs", "Write uppercase N, P, R"],
+          "formativeAssessment": "Ask 'Where is...?' and answer using 'next to' or 'opposite'."
+        }
+      ]
+    },
+    {
+      "id": "3ap-seq-4",
+      "number": 4,
+      "titleEn": "Playtime",
+      "titleAr": "وقت اللعب",
+      "titleFr": "Temps de jeu",
+      "theme": "Toys & Favourite Toy",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-4-sec-1",
+          "titleEn": "Toys",
+          "titleAr": "الألعاب",
+          "titleFr": "Les jouets",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-ball",
+              "word": "Ball",
+              "phonetic": "/bɔːl/",
+              "arabicHint": "كرة",
+              "frenchHint": "Ballon",
+              "exampleSentence": "I have got a ball.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "⚽"
+            },
+            {
+              "id": "3ap-w-bike",
+              "word": "Bike",
+              "phonetic": "/baɪk/",
+              "arabicHint": "دراجة",
+              "frenchHint": "Vélo",
+              "exampleSentence": "My bike is red.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚲"
+            },
+            {
+              "id": "3ap-w-car",
+              "word": "Car",
+              "phonetic": "/kɑː/",
+              "arabicHint": "سيارة لعبة",
+              "frenchHint": "Voiture",
+              "exampleSentence": "It is a small car.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚗"
+            },
+            {
+              "id": "3ap-w-doll",
+              "word": "Doll",
+              "phonetic": "/dɒl/",
+              "arabicHint": "دمية",
+              "frenchHint": "Poupée",
+              "exampleSentence": "It is a pretty doll.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🪆"
+            },
+            {
+              "id": "3ap-w-kite",
+              "word": "Kite",
+              "phonetic": "/kaɪt/",
+              "arabicHint": "طائرة ورقية",
+              "frenchHint": "Cerf-volant",
+              "exampleSentence": "I fly my kite in the park.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🪁"
+            },
+            {
+              "id": "3ap-w-robot",
+              "word": "Robot",
+              "phonetic": "/ˈrəʊbɒt/",
+              "arabicHint": "روبوت",
+              "frenchHint": "Robot",
+              "exampleSentence": "Look at my blue robot!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🤖"
+            },
+            {
+              "id": "3ap-w-train",
+              "word": "Train",
+              "phonetic": "/treɪn/",
+              "arabicHint": "قطار",
+              "frenchHint": "Train",
+              "exampleSentence": "I have got a long train.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🚂"
+            }
+          ],
+          "grammarFocus": ["What's this toy? It is a doll.", "Have you got toys? Yes, I have got a/an..."],
+          "communicativeFunctions": ["Naming toys", "Saying which toys you have got"],
+          "phonicsFocus": {
+            "targetSounds": ["Curved strokes c, a, d, e, g"],
+            "examples": ["car", "doll", "bag"],
+            "note": "Recognize initial letters in toy words."
+          },
+          "handwritingNote": "Stroke Family 3 lowercase: c, a, d, e, g.",
+          "listeningScript": {
+            "title": "Toy Box Surprise",
+            "lines": [
+              { "speaker": "Rami", "text": "Have you got toys, Maya?" },
+              { "speaker": "Maya", "text": "Yes, I have got a doll, a kite and a yellow ball." },
+              { "speaker": "Rami", "text": "What is this toy?" },
+              { "speaker": "Maya", "text": "It is a robot!" }
+            ]
+          },
+          "readingText": {
+            "title": "My Toy Box",
+            "text": "I have got many toys. I have got a ball, a bike, a car and a train. Toys are fun!",
+            "wordCount": 20
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s4-1-q1",
+              "skill": "main_idea",
+              "promptEn": "What is this short text about?",
+              "promptAr": "عمّ يتحدث هذا النص القصير؟",
+              "options": ["Toys", "School subjects", "Rooms in a house"],
+              "correctIndex": 0,
+              "explanationEn": "The text names toys: ball, bike, car, and train."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s4-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Have you got toys? Yes, ___ have got a kite.",
+              "promptAr": "أكمل الإجابة:",
+              "options": ["I", "It", "She"],
+              "correctAnswer": "I"
+            },
+            {
+              "id": "3ap-s4-1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: is / a / It / robot.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["It is a robot.", "A robot is It.", "Is it robot a."],
+              "correctAnswer": "It is a robot."
+            }
+          ],
+          "tasks": ["Ask 'What is this toy?'", "Write lowercase c, a, d, e, g"],
+          "formativeAssessment": "Name 4 toys and say 'I have got a...'."
+        },
+        {
+          "id": "3ap-seq-4-sec-2",
+          "titleEn": "Favourite Toy",
+          "titleAr": "لعبتي المفضلة",
+          "titleFr": "Mon jouet préféré",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 5,
+          "vocabulary": [
+            {
+              "id": "3ap-w-favourite",
+              "word": "Favourite",
+              "phonetic": "/ˈfeɪvərɪt/",
+              "arabicHint": "المفضل",
+              "frenchHint": "Préféré",
+              "exampleSentence": "My favourite toy is my bike.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "⭐"
+            },
+            {
+              "id": "3ap-w-computer",
+              "word": "Computer",
+              "phonetic": "/kəmˈpjuːtə/",
+              "arabicHint": "حاسوب",
+              "frenchHint": "Ordinateur",
+              "exampleSentence": "I play learning games on my computer.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "💻"
+            },
+            {
+              "id": "3ap-w-black",
+              "word": "Black",
+              "phonetic": "/blæk/",
+              "arabicHint": "أسود",
+              "frenchHint": "Noir",
+              "exampleSentence": "Its colour is black.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "⬛"
+            },
+            {
+              "id": "3ap-w-white",
+              "word": "White",
+              "phonetic": "/waɪt/",
+              "arabicHint": "أبيض",
+              "frenchHint": "Blanc",
+              "exampleSentence": "My kite is white and blue.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "⬜"
+            },
+            {
+              "id": "3ap-w-yellow",
+              "word": "Yellow",
+              "phonetic": "/ˈjeləʊ/",
+              "arabicHint": "أصفر",
+              "frenchHint": "Jaune",
+              "exampleSentence": "The ball is yellow.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "🟡"
+            }
+          ],
+          "grammarFocus": ["What's your favourite toy? My favourite toy's...", "What's its colour? Its colour's..."],
+          "communicativeFunctions": ["Asking and talking about favourite toys and colors"],
+          "phonicsFocus": {
+            "targetSounds": ["/æ/ spelt 'a'"],
+            "examples": ["black", "bag", "dad", "hat"],
+            "note": "Short /æ/ sound spelt 'a'."
+          },
+          "handwritingNote": "Stroke Family 3 uppercase: C, A, D, E, G.",
+          "listeningScript": {
+            "title": "Favourite Colour",
+            "lines": [
+              { "speaker": "Lina", "text": "What is your favourite toy?" },
+              { "speaker": "Anes", "text": "My favourite toy is my car." },
+              { "speaker": "Lina", "text": "What is its colour?" },
+              { "speaker": "Anes", "text": "Its colour is black and red!" }
+            ]
+          },
+          "readingText": {
+            "title": "Anes and His Bike",
+            "text": "Hello! I am Anes. My favourite toy is my bike. Its colour is black and yellow. I ride it on Saturday.",
+            "wordCount": 21
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s4-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is Anes's favourite toy?",
+              "promptAr": "ما هي لعبة أنس المفضلة؟",
+              "options": ["His bike", "His doll", "His train"],
+              "correctIndex": 0,
+              "explanationEn": "Anes says: 'My favourite toy is my bike.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s4-2-p1",
+              "kind": "meaning",
+              "promptEn": "Which word has the /æ/ sound like 'bag'?",
+              "promptAr": "أي كلمة تحوي نفس صوت الحرف a في كلمة bag؟",
+              "options": ["black", "kite", "blue"],
+              "correctAnswer": "black"
+            },
+            {
+              "id": "3ap-s4-2-p2",
+              "kind": "gap_fill",
+              "promptEn": "What's its colour? ___ colour is yellow.",
+              "promptAr": "أكمل الجملة:",
+              "options": ["Its", "His", "Her"],
+              "correctAnswer": "Its"
+            }
+          ],
+          "tasks": ["Play Pictionary with toys & colors", "Write uppercase C, A, D, E, G"],
+          "formativeAssessment": "Pause 2 review: tell a friend your favourite toy and its color."
+        }
+      ]
+    },
+    {
+      "id": "3ap-seq-5",
+      "number": 5,
+      "titleEn": "Pets",
+      "titleAr": "الحيوانات الأليفة",
+      "titleFr": "Les animaux domestiques",
+      "theme": "Pets & Body Parts",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-5-sec-1",
+          "titleEn": "Pets",
+          "titleAr": "حيواناتي الأليفة",
+          "titleFr": "Mes animaux",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-pet",
+              "word": "Pet",
+              "phonetic": "/pet/",
+              "arabicHint": "حيوان أليف",
+              "frenchHint": "Animal de compagnie",
+              "exampleSentence": "Have you got a pet?",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐾"
+            },
+            {
+              "id": "3ap-w-cat",
+              "word": "Cat",
+              "phonetic": "/kæt/",
+              "arabicHint": "قط",
+              "frenchHint": "Chat",
+              "exampleSentence": "It is a white cat.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐱"
+            },
+            {
+              "id": "3ap-w-dog",
+              "word": "Dog",
+              "phonetic": "/dɒɡ/",
+              "arabicHint": "كلب",
+              "frenchHint": "Chien",
+              "exampleSentence": "Its name is Rex. It is a dog.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐶"
+            },
+            {
+              "id": "3ap-w-canary",
+              "word": "Canary",
+              "phonetic": "/kəˈneəri/",
+              "arabicHint": "عصفور الكناري",
+              "frenchHint": "Canari",
+              "exampleSentence": "My canary is yellow.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐦"
+            },
+            {
+              "id": "3ap-w-chick",
+              "word": "Chick",
+              "phonetic": "/tʃɪk/",
+              "arabicHint": "كتكوت",
+              "frenchHint": "Poussin",
+              "exampleSentence": "Look at the little chick!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐥"
+            },
+            {
+              "id": "3ap-w-lamb",
+              "word": "Lamb",
+              "phonetic": "/læm/",
+              "arabicHint": "خروف صغير",
+              "frenchHint": "Agneau",
+              "exampleSentence": "The lamb is white.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐑"
+            },
+            {
+              "id": "3ap-w-goldfish",
+              "word": "Goldfish",
+              "phonetic": "/ˈɡəʊldfɪʃ/",
+              "arabicHint": "سمكة ذهبية",
+              "frenchHint": "Poisson rouge",
+              "exampleSentence": "I have got a goldfish.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐠"
+            }
+          ],
+          "grammarFocus": ["Have you got a pet? Yes, I have.", "What is it? It's a cat.", "What is its name?"],
+          "communicativeFunctions": ["Asking about and naming pets"],
+          "phonicsFocus": {
+            "targetSounds": ["Oval letters o, q, f, s"],
+            "examples": ["dog", "fish", "six"],
+            "note": "Blend CVC pet words: c-a-t, d-o-g."
+          },
+          "handwritingNote": "Stroke Family 3 lowercase: o, q, f, s.",
+          "listeningScript": {
+            "title": "Have You Got a Pet?",
+            "lines": [
+              { "speaker": "Salma", "text": "Have you got a pet, Adam?" },
+              { "speaker": "Adam", "text": "Yes, I have. It is a cat." },
+              { "speaker": "Salma", "text": "What is its name?" },
+              { "speaker": "Adam", "text": "Its name is Mimi!" }
+            ]
+          },
+          "readingText": {
+            "title": "Mimi the Cat",
+            "text": "I have got a pet. It is a cat. Its name is Mimi. Mimi is white and friendly.",
+            "wordCount": 18
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s5-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What is the cat's name?",
+              "promptAr": "ما اسم القطة؟",
+              "options": ["Mimi", "Rex", "Bibo"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'Its name is Mimi.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s5-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "Have you got a pet? Yes, I ___.",
+              "promptAr": "أكمل الإجابة القصيرة:",
+              "options": ["have", "am", "is"],
+              "correctAnswer": "have"
+            },
+            {
+              "id": "3ap-s5-1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: is / name / Its / Mimi.",
+              "promptAr": "رتّب الكلمات:",
+              "options": ["Its name is Mimi.", "Name is Its Mimi.", "Mimi is name Its."],
+              "correctAnswer": "Its name is Mimi."
+            }
+          ],
+          "tasks": ["Read CVC words: cat, dog", "Write lowercase o, q, f, s"],
+          "formativeAssessment": "Ask a friend 'Have you got a pet?' and answer."
+        },
+        {
+          "id": "3ap-seq-5-sec-2",
+          "titleEn": "Pet's Body Parts",
+          "titleAr": "أجزاء جسم الحيوان الأليف",
+          "titleFr": "Parties du corps de l'animal",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-tail",
+              "word": "Tail",
+              "phonetic": "/teɪl/",
+              "arabicHint": "ذيل",
+              "frenchHint": "Queue",
+              "exampleSentence": "The cat has got a long tail.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐈"
+            },
+            {
+              "id": "3ap-w-feather",
+              "word": "Feather",
+              "phonetic": "/ˈfeðə/",
+              "arabicHint": "ريش",
+              "frenchHint": "Plume",
+              "exampleSentence": "The canary has got yellow feathers.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🪶"
+            },
+            {
+              "id": "3ap-w-bill",
+              "word": "Bill / Beak",
+              "phonetic": "/bɪl/",
+              "arabicHint": "منقار",
+              "frenchHint": "Bec",
+              "exampleSentence": "The chick has got a small bill.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐤"
+            },
+            {
+              "id": "3ap-w-fin",
+              "word": "Fin",
+              "phonetic": "/fɪn/",
+              "arabicHint": "زعنفة",
+              "frenchHint": "Nageoire",
+              "exampleSentence": "The goldfish has got a little fin.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐟"
+            },
+            {
+              "id": "3ap-w-hair",
+              "word": "Hair",
+              "phonetic": "/heə/",
+              "arabicHint": "شعر / وبر",
+              "frenchHint": "Poil",
+              "exampleSentence": "My dog has got brown hair.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🐕"
+            },
+            {
+              "id": "3ap-w-big-small",
+              "word": "Big / Small",
+              "phonetic": "/bɪɡ/ /smɔːl/",
+              "arabicHint": "كبير / صغير",
+              "frenchHint": "Grand / Petit",
+              "exampleSentence": "It has got small ears.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "📏"
+            },
+            {
+              "id": "3ap-w-long-short",
+              "word": "Long / Short",
+              "phonetic": "/lɒŋ/ /ʃɔːt/",
+              "arabicHint": "طويل / قصير",
+              "frenchHint": "Long / Court",
+              "exampleSentence": "It has got a long tail.",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "↔️"
+            }
+          ],
+          "grammarFocus": ["It has got a tail / feathers / fins."],
+          "communicativeFunctions": ["Describing a pet's body parts and size"],
+          "phonicsFocus": {
+            "targetSounds": ["/ɒ/ spelt 'o'"],
+            "examples": ["on", "dog", "doll", "box"],
+            "note": "Short /ɒ/ sound spelt 'o'."
+          },
+          "handwritingNote": "Stroke Family 3 uppercase: O, Q, F, S.",
+          "listeningScript": {
+            "title": "Guess My Pet",
+            "lines": [
+              { "speaker": "Yanis", "text": "My pet is yellow and small. It has got feathers and a small bill." },
+              { "speaker": "Lina", "text": "Is it a canary?" },
+              { "speaker": "Yanis", "text": "Yes! It is my canary!" }
+            ]
+          },
+          "readingText": {
+            "title": "My Goldfish",
+            "text": "I have got a goldfish. It is small and orange. It has got a big tail and two fins.",
+            "wordCount": 19
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s5-2-q1",
+              "skill": "specific_detail",
+              "promptEn": "What has the goldfish got?",
+              "promptAr": "ماذا تملك السمكة الذهبية؟",
+              "options": ["A big tail and two fins", "Feathers and a bill", "Long hair"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'It has got a big tail and two fins.'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s5-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "The canary has got yellow ___.",
+              "promptAr": "الكناري يملك:",
+              "options": ["feathers", "fins", "tables"],
+              "correctAnswer": "feathers"
+            },
+            {
+              "id": "3ap-s5-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /ɒ/ sound like 'dog'?",
+              "promptAr": "أي كلمة تحوي نفس صوت الحرف o في dog؟",
+              "options": ["on", "cat", "fin"],
+              "correctAnswer": "on"
+            }
+          ],
+          "tasks": ["Match pets to body parts", "Write uppercase O, Q, F, S"],
+          "formativeAssessment": "Describe your pet or favourite animal in two short sentences."
+        }
+      ]
+    },
+    {
+      "id": "3ap-seq-6",
+      "number": 6,
+      "titleEn": "Fancy Birthday",
+      "titleAr": "حفلة عيد الميلاد",
+      "titleFr": "Un joyeux anniversaire",
+      "theme": "Birthday Invitation & Celebration",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "3ap-seq-6-sec-1",
+          "titleEn": "Party Invitation",
+          "titleAr": "دعوة عيد الميلاد",
+          "titleFr": "Invitation d'anniversaire",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 6,
+          "vocabulary": [
+            {
+              "id": "3ap-w-birthday",
+              "word": "Birthday",
+              "phonetic": "/ˈbɜːθdeɪ/",
+              "arabicHint": "عيد ميلاد",
+              "frenchHint": "Anniversaire",
+              "exampleSentence": "My birthday is on Saturday.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎂"
+            },
+            {
+              "id": "3ap-w-party",
+              "word": "Party",
+              "phonetic": "/ˈpɑːti/",
+              "arabicHint": "حفلة",
+              "frenchHint": "Fête",
+              "exampleSentence": "The party is at two.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎉"
+            },
+            {
+              "id": "3ap-w-guests",
+              "word": "Guests",
+              "phonetic": "/ɡests/",
+              "arabicHint": "ضيوف",
+              "frenchHint": "Invités",
+              "exampleSentence": "My friends are the guests.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🥳"
+            },
+            {
+              "id": "3ap-w-saturday",
+              "word": "Saturday",
+              "phonetic": "/ˈsætədeɪ/",
+              "arabicHint": "السبت",
+              "frenchHint": "Samedi",
+              "exampleSentence": "Come on Saturday at two!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "📅"
+            },
+            {
+              "id": "3ap-w-thankyou",
+              "word": "Thank you",
+              "phonetic": "/θæŋk juː/",
+              "arabicHint": "شكراً لك",
+              "frenchHint": "Merci",
+              "exampleSentence": "Ok, thank you! My pleasure.",
+              "partOfSpeech": "expression",
+              "visualEmoji": "🙏"
+            }
+          ],
+          "grammarFocus": ["My birthday is on (Saturday).", "What time is the party? It's at (two).", "Thank you. / My pleasure."],
+          "communicativeFunctions": ["Inviting friends", "Asking about the day and time of a party", "Responding politely"],
+          "phonicsFocus": {
+            "targetSounds": ["/e/ spelt 'e'"],
+            "examples": ["ten", "pen", "pet", "red"],
+            "note": "Short /e/ sound spelt 'e'."
+          },
+          "handwritingNote": "Stroke Family 4 lowercase: v, w, x, y, z.",
+          "listeningScript": {
+            "title": "Come to My Party!",
+            "lines": [
+              { "speaker": "Ines", "text": "Hi! My birthday is on Saturday. Come to my party!" },
+              { "speaker": "Nour", "text": "What time is the party?" },
+              { "speaker": "Ines", "text": "It is at two." },
+              { "speaker": "Nour", "text": "Ok, thank you! See you on Saturday!" }
+            ]
+          },
+          "readingText": {
+            "title": "Birthday Card",
+            "text": "Dear friend, my birthday party is on Saturday at two. I am nine! Please come.",
+            "wordCount": 15
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s6-1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What time is the birthday party?",
+              "promptAr": "في أي ساعة تبدأ الحفلة؟",
+              "options": ["At two", "At ten", "At six"],
+              "correctIndex": 0,
+              "explanationEn": "The invitation says: 'on Saturday at two'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s6-1-p1",
+              "kind": "gap_fill",
+              "promptEn": "What time is the party? It is ___ two.",
+              "promptAr": "نستعمل قبل الساعة:",
+              "options": ["at", "on", "under"],
+              "correctAnswer": "at"
+            },
+            {
+              "id": "3ap-s6-1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word has the /e/ sound like 'ten'?",
+              "promptAr": "أي كلمة تحوي نفس الصوت /e/ مثل ten؟",
+              "options": ["red", "six", "bag"],
+              "correctAnswer": "red"
+            }
+          ],
+          "tasks": ["Read a birthday card", "Write lowercase v, w, x, y, z"],
+          "formativeAssessment": "Invite a friend to your party and tell the day and time."
+        },
+        {
+          "id": "3ap-seq-6-sec-2",
+          "titleEn": "Party Celebration",
+          "titleAr": "الاحتفال بعيد الميلاد",
+          "titleFr": "Célébration d'anniversaire",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "3ap-w-cake",
+              "word": "Cake & Candles",
+              "phonetic": "/keɪk/",
+              "arabicHint": "كعكة وشموع",
+              "frenchHint": "Gâteau et bougies",
+              "exampleSentence": "There are nine candles on the cake.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🎂"
+            },
+            {
+              "id": "3ap-w-juice",
+              "word": "Juice / Drinks",
+              "phonetic": "/dʒuːs/",
+              "arabicHint": "عصير / مشروبات",
+              "frenchHint": "Jus / Boissons",
+              "exampleSentence": "Have a drink, please.",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🧃"
+            },
+            {
+              "id": "3ap-w-sweets",
+              "word": "Candies / Sweets",
+              "phonetic": "/swiːts/",
+              "arabicHint": "حلويات",
+              "frenchHint": "Bonbons",
+              "exampleSentence": "Please, help yourself to sweets!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "🍬"
+            },
+            {
+              "id": "3ap-w-eyes",
+              "word": "Eyes & Ears",
+              "phonetic": "/aɪz/ /ɪəz/",
+              "arabicHint": "عيون وآذان",
+              "frenchHint": "Yeux et oreilles",
+              "exampleSentence": "Close your eyes and make a wish!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "👀"
+            },
+            {
+              "id": "3ap-w-mouth",
+              "word": "Nose & Mouth",
+              "phonetic": "/nəʊz/ /maʊθ/",
+              "arabicHint": "أنف وفم",
+              "frenchHint": "Nez et bouche",
+              "exampleSentence": "Smile with your mouth and cheeks!",
+              "partOfSpeech": "noun",
+              "visualEmoji": "😊"
+            },
+            {
+              "id": "3ap-w-happy",
+              "word": "Happy / Glad",
+              "phonetic": "/ˈhæpi/",
+              "arabicHint": "سعيد / مسرور",
+              "frenchHint": "Heureux / Content",
+              "exampleSentence": "Happy birthday! I am so glad!",
+              "partOfSpeech": "adjective",
+              "visualEmoji": "😄"
+            }
+          ],
+          "grammarFocus": ["Happy birthday!", "Please, help yourself.", "Have a drink, please. Thanks. My pleasure."],
+          "communicativeFunctions": ["Wishing someone a happy birthday", "Offering food and drinks politely", "Naming parts of the face"],
+          "phonicsFocus": {
+            "targetSounds": ["/f/ vs /v/"],
+            "examples": ["fan / van", "five", "fork"],
+            "note": "Gentle air for /f/ (fork), voice buzz for /v/ (van)."
+          },
+          "handwritingNote": "Stroke Family 4 uppercase: V, W, X, Y, Z. You now know all 26 letters!",
+          "listeningScript": {
+            "title": "Happy Birthday Song & Wishes",
+            "lines": [
+              { "speaker": "Friends", "text": "Happy birthday, Ines! Look at the cake and candles!" },
+              { "speaker": "Ines", "text": "Thank you! I am very happy! Please, help yourself." },
+              { "speaker": "Mum", "text": "Have a glass of juice, please." },
+              { "speaker": "Guests", "text": "Thanks! My pleasure!" }
+            ]
+          },
+          "readingText": {
+            "title": "A Joyful Party",
+            "text": "Today is my birthday party. I am happy and excited! There is a big cake with candles, juice and sweets. My friends say Happy Birthday!",
+            "wordCount": 26
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3ap-s6-2-q1",
+              "skill": "main_idea",
+              "promptEn": "How does the birthday child feel?",
+              "promptAr": "بماذا يشعر صاحب عيد الميلاد؟",
+              "options": ["Happy and excited", "Sad", "Tired"],
+              "correctIndex": 0,
+              "explanationEn": "The text says: 'I am happy and excited!'"
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3ap-s6-2-p1",
+              "kind": "gap_fill",
+              "promptEn": "Have a drink, please! — ___. My pleasure.",
+              "promptAr": "كيف نرد بأدب على من يقدم لنا عصيراً؟",
+              "options": ["Thanks", "Under", "Two"],
+              "correctAnswer": "Thanks"
+            },
+            {
+              "id": "3ap-s6-2-p2",
+              "kind": "meaning",
+              "promptEn": "Which word starts with /f/ like 'fork'?",
+              "promptAr": "أي كلمة تبدأ بالصوت /f/ مثل fork؟",
+              "options": ["fan", "van", "cake"],
+              "correctAnswer": "fan"
+            }
+          ],
+          "tasks": ["Point to eyes, nose, ears, mouth, lips, cheeks", "Write uppercase V, W, X, Y, Z"],
+          "formativeAssessment": "Pause 3 final check: sing Happy Birthday and offer a drink politely."
+        }
+      ]
+    }
+  ]
+}

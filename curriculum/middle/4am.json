@@ -1,0 +1,140 @@
+{
+  "levelId": "4am",
+  "cycle": "middle",
+  "code": "4AM",
+  "cefrRange": "A2",
+  "examAlignment": "BEM Exam Prep",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 4AM] Paste the official Algerian Ministry of National Education 4th Year Middle School (BEM) English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_4AM_BEM_READING_COMPETENCY_HERE",
+      "PASTE_4AM_BEM_WRITTEN_PRODUCTION_HERE"
+    ],
+    "officialReferenceNote": "Sample starter sequence included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "4am-seq-1",
+      "number": 1,
+      "titleEn": "Me, Universal Landmarks & Outstanding Figures",
+      "titleAr": "أنا والمعالم العالمية والشخصيات البارزة",
+      "titleFr": "Monuments universels et figures marquantes",
+      "theme": "Landmarks & Heritage",
+      "estimatedMinutes": 25,
+      "sections": [
+        {
+          "id": "4am-seq-1-sec-1",
+          "titleEn": "Describing Landmarks and Historical Figures",
+          "titleAr": "وصف المعالم التاريخية والشخصيات البارزة",
+          "titleFr": "Décrire des monuments et personnalités",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "4am-w-landmark",
+              "word": "Landmark",
+              "phonetic": "/ˈlændmɑːk/",
+              "arabicHint": "مَعلم",
+              "frenchHint": "Monument",
+              "exampleSentence": "Timgad is an ancient Algerian landmark.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-built",
+              "word": "Built",
+              "phonetic": "/bɪlt/",
+              "arabicHint": "بُني",
+              "frenchHint": "Construit",
+              "exampleSentence": "The bridge was built in the nineteenth century.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "4am-w-heritage",
+              "word": "Heritage",
+              "phonetic": "/ˈherɪtɪdʒ/",
+              "arabicHint": "تراث",
+              "frenchHint": "Patrimoine",
+              "exampleSentence": "We should protect our cultural heritage.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-biography",
+              "word": "Biography",
+              "phonetic": "/baɪˈɒɡrəfi/",
+              "arabicHint": "سيرة ذاتية",
+              "frenchHint": "Biographie",
+              "exampleSentence": "Read a short biography of Ibn Khaldoun.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "4am-w-discover",
+              "word": "Discover",
+              "phonetic": "/dɪˈskʌvə/",
+              "arabicHint": "يكتشف",
+              "frenchHint": "Découvrir",
+              "exampleSentence": "Travelers love to discover new places.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Passive voice (past simple)", "Comparatives & superlatives", "Cause & effect connectors"],
+          "communicativeFunctions": ["Narrating historical facts", "Comparing monuments"],
+          "learningSituations": [
+            {
+              "id": "4am-s1-sit-1",
+              "type": "assessment",
+              "titleEn": "BEM Situation of Integration: Travel Guide",
+              "titleAr": "وضعية إدماجية: دليل سياحي لمعلم جزائري",
+              "objectiveEn": "Produce a structured BEM-style paragraph about an Algerian landmark.",
+              "promptEn": "Write an email to a foreign friend describing a famous landmark in Algeria."
+            }
+          ],
+          "tasks": ["BEM Reading Comprehension (True/False + Lexis)", "Passive voice transformation", "Situation of Integration email"],
+          "formativeAssessment": "BEM mock section: text questions + grammar mastery + 8-line email.",
+          "listeningScript": {
+            "title": "Discovering Timgad",
+            "lines": [
+              { "speaker": "Guide", "text": "Welcome to Timgad, an extraordinary Roman landmark in Batna." },
+              { "speaker": "Student", "text": "When was it built, and why is it important to our heritage?" },
+              { "speaker": "Guide", "text": "It was built in 100 AD and helps us discover ancient Algerian history." }
+            ]
+          },
+          "readingText": {
+            "title": "A Famous Algerian Landmark",
+            "text": "The Casbah of Algiers is a famous historical landmark overlooking the Mediterranean Sea. Its narrow streets and traditional houses were built centuries ago. Today, it is protected as part of UNESCO cultural heritage, attracting visitors who want to discover Algerian history.",
+            "wordCount": 42
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "4am-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "Why is the Casbah of Algiers significant?",
+              "promptAr": "لماذا تُعد قصبة الجزائر معلماً مهماً؟",
+              "options": ["It is a UNESCO cultural heritage landmark", "It was built last year", "It is a shopping mall"],
+              "correctIndex": 0,
+              "explanationEn": "The text states it is protected as part of UNESCO cultural heritage."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "4am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "The ancient bridge ___ built in the nineteenth century.",
+              "promptAr": "أكمل صيغة المبني للمجهول في الماضي:",
+              "options": ["was", "were", "is"],
+              "correctAnswer": "was"
+            },
+            {
+              "id": "4am-s1-p2",
+              "kind": "meaning",
+              "promptEn": "Which word means 'a written story of a person's life'?",
+              "promptAr": "اختر المصطلح المطابق للتعريف:",
+              "options": ["Biography", "Heritage", "Landmark"],
+              "correctAnswer": "Biography"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

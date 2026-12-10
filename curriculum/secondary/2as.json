@@ -1,0 +1,139 @@
+{
+  "levelId": "2as",
+  "cycle": "secondary",
+  "code": "2AS",
+  "cefrRange": "B1",
+  "examAlignment": "Baccalaureate Track",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 2AS] Paste the official Algerian Ministry of National Education 2nd Year Secondary English syllabus units and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_2AS_TEXT_ANALYSIS_COMPETENCY_HERE",
+      "PASTE_2AS_ESSAY_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Sample starter unit included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "2as-seq-1",
+      "number": 1,
+      "titleEn": "Signs of the Time: Lifestyle & Innovation",
+      "titleAr": "ملامح العصر: أنماط الحياة والابتكار",
+      "titleFr": "Signes du temps : modes de vie et innovation",
+      "theme": "Social Change & Technology",
+      "estimatedMinutes": 30,
+      "sections": [
+        {
+          "id": "2as-seq-1-sec-1",
+          "titleEn": "Comparing Past and Modern Lifestyles",
+          "titleAr": "مقارنة أنماط الحياة قديماً وحديثاً",
+          "titleFr": "Comparer modes de vie passés et modernes",
+          "focusSkills": ["reading", "writing", "speaking", "listening"],
+          "maxNewWords": 8,
+          "vocabulary": [
+            {
+              "id": "2as-w-sustainable",
+              "word": "Sustainable",
+              "phonetic": "/səˈsteɪnəbl/",
+              "arabicHint": "مستدام",
+              "frenchHint": "Durable",
+              "exampleSentence": "Cities need sustainable energy solutions.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2as-w-habit",
+              "word": "Habit",
+              "phonetic": "/ˈhæbɪt/",
+              "arabicHint": "عادة",
+              "frenchHint": "Habitude",
+              "exampleSentence": "People used to have different eating habits.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-contrast",
+              "word": "Contrast",
+              "phonetic": "/ˈkɒntrɑːst/",
+              "arabicHint": "تباين / مقارنة",
+              "frenchHint": "Contraste",
+              "exampleSentence": "In contrast to the past, information travels instantly.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-impact",
+              "word": "Impact",
+              "phonetic": "/ˈɪmpækt/",
+              "arabicHint": "تأثير",
+              "frenchHint": "Impact",
+              "exampleSentence": "Digital tools have a major impact on study habits.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2as-w-evolve",
+              "word": "Evolve",
+              "phonetic": "/ɪˈvɒlv/",
+              "arabicHint": "يتطور",
+              "frenchHint": "Évoluer",
+              "exampleSentence": "Learning methods continue to evolve.",
+              "partOfSpeech": "verb"
+            }
+          ],
+          "grammarFocus": ["Used to / didn't use to", "Contrast linkers (whereas, while, however)"],
+          "communicativeFunctions": ["Comparing past and present", "Supporting arguments with examples"],
+          "learningSituations": [
+            {
+              "id": "2as-s1-sit-1",
+              "type": "integration",
+              "titleEn": "Compare & Contrast Essay",
+              "titleAr": "مقال مقارنة بين الماضي والحاضر",
+              "objectiveEn": "Write a 2-paragraph comparison essay with clear topic sentences.",
+              "promptEn": "Compare how students researched information 30 years ago versus today."
+            }
+          ],
+          "tasks": ["Identify text coherence markers", "Write a balanced comparison paragraph"],
+          "formativeAssessment": "Text analysis + structured comparison essay.",
+          "listeningScript": {
+            "title": "Past vs. Modern Study Habits",
+            "lines": [
+              { "speaker": "Grandfather", "text": "In the past, students used to spend hours searching paper encyclopedias." },
+              { "speaker": "Rania", "text": "Whereas today, digital libraries let us access data instantly—though we still need sustainable reading habits!" }
+            ]
+          },
+          "readingText": {
+            "title": "How Daily Habits Evolve",
+            "text": "Fifty years ago, families used to rely heavily on local markets and handwritten letters. In contrast, modern cities are shaped by digital tools that have a major impact on communication and work. However, communities now focus on sustainable habits to balance innovation with wellbeing.",
+            "wordCount": 44
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2as-s1-q1",
+              "skill": "main_idea",
+              "promptEn": "How has lifestyle changed according to the passage?",
+              "promptAr": "كيف تطورت أنماط الحياة حسب النص؟",
+              "options": ["Digital tools transformed communication while sustainability grew in focus", "Handwritten letters replaced the internet", "Cities stopped evolving"],
+              "correctIndex": 0,
+              "explanationEn": "The passage contrasts past habits with modern digital tools and sustainable goals."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "People ___ write letters by hand; today they send emails.",
+              "promptAr": "أكمل للتعبير عن عادة في الماضي:",
+              "options": ["used to", "use to", "are used"],
+              "correctAnswer": "used to"
+            },
+            {
+              "id": "2as-s1-p2",
+              "kind": "gap_fill",
+              "promptEn": "___ past students relied on libraries, modern learners use both books and digital archives.",
+              "promptAr": "اختر أداة التباين المناسبة:",
+              "options": ["Whereas", "Because", "For example"],
+              "correctAnswer": "Whereas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

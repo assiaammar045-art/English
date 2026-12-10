@@ -1,0 +1,139 @@
+{
+  "levelId": "3as",
+  "cycle": "secondary",
+  "code": "3AS",
+  "cefrRange": "B1+ / B2-",
+  "examAlignment": "Baccalaureate (BAC)",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 3AS] Paste the official Algerian Ministry of National Education 3rd Year Secondary (Baccalaureate) English syllabus themes and stream guidelines here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_3AS_BAC_READING_ANALYSIS_HERE",
+      "PASTE_3AS_BAC_WRITTEN_EXPRESSION_HERE"
+    ],
+    "officialReferenceNote": "Sample starter unit included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "3as-seq-1",
+      "number": 1,
+      "titleEn": "Ethics, Accountability & Academic Integrity",
+      "titleAr": "الأخلاق والمسؤولية والنزاهة العلمية",
+      "titleFr": "Éthique, responsabilité et intégrité",
+      "theme": "Ethics & Civic Responsibility",
+      "estimatedMinutes": 35,
+      "sections": [
+        {
+          "id": "3as-seq-1-sec-1",
+          "titleEn": "Analyzing Argumentative Texts for BAC",
+          "titleAr": "تحليل النصوص الحجاجية للبكالوريا",
+          "titleFr": "Analyser un texte argumentatif (BAC)",
+          "focusSkills": ["reading", "writing", "speaking"],
+          "maxNewWords": 8,
+          "vocabulary": [
+            {
+              "id": "3as-w-integrity",
+              "word": "Integrity",
+              "phonetic": "/ɪnˈteɡrəti/",
+              "arabicHint": "نزاهة",
+              "frenchHint": "Intégrité",
+              "exampleSentence": "Academic integrity builds trust in research.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "3as-w-accountable",
+              "word": "Accountable",
+              "phonetic": "/əˈkaʊntəbl/",
+              "arabicHint": "مسؤول / خاضع للمساءلة",
+              "frenchHint": "Responsable",
+              "exampleSentence": "Institutions must remain accountable to citizens.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-counterfeit",
+              "word": "Counterfeit",
+              "phonetic": "/ˈkaʊntəfɪt/",
+              "arabicHint": "مقلد / مزور",
+              "frenchHint": "Contrefait",
+              "exampleSentence": "Counterfeit goods harm consumers and honest businesses.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "3as-w-advocate",
+              "word": "Advocate",
+              "phonetic": "/ˈædvəkeɪt/",
+              "arabicHint": "يدافع عن / يؤيد",
+              "frenchHint": "Défendre",
+              "exampleSentence": "Educators advocate for transparent grading standards.",
+              "partOfSpeech": "verb"
+            },
+            {
+              "id": "3as-w-consequence",
+              "word": "Consequence",
+              "phonetic": "/ˈkɒnsɪkwəns/",
+              "arabicHint": "نتيجة / عاقبة",
+              "frenchHint": "Conséquence",
+              "exampleSentence": "Plagiarism carries serious academic consequences.",
+              "partOfSpeech": "noun"
+            }
+          ],
+          "grammarFocus": ["Expressing condition (Provided that / As long as)", "Wish & regret", "Syllable stress & morphology"],
+          "communicativeFunctions": ["Evaluating arguments", "Writing a BAC argumentative essay"],
+          "learningSituations": [
+            {
+              "id": "3as-s1-sit-1",
+              "type": "assessment",
+              "titleEn": "BAC Written Expression Workshop",
+              "titleAr": "ورشة التعبير الكتابي للبكالوريا",
+              "objectiveEn": "Compose a well-argued 120-word opinion essay with thesis, arguments, and conclusion.",
+              "promptEn": "Write an essay explaining why ethical standards matter in education and work."
+            }
+          ],
+          "tasks": ["BAC text comprehension & reference words", "Word formation (noun/verb/adjective)", "Argumentative essay"],
+          "formativeAssessment": "BAC-format Part 1 Reading/Text Exploration + Part 2 Written Expression.",
+          "listeningScript": {
+            "title": "Academic Integrity Forum",
+            "lines": [
+              { "speaker": "Dean", "text": "Provided that institutions remain accountable, public trust in science grows." },
+              { "speaker": "Researcher", "text": "Indeed, educators must advocate for strict integrity and warn against counterfeit work." }
+            ]
+          },
+          "readingText": {
+            "title": "Why Integrity Matters",
+            "text": "Academic integrity is the cornerstone of credible education. Provided that students cite sources honestly and avoid counterfeit work, universities can maintain fair standards. When individuals are held accountable, society reaps lasting ethical consequences rather than short-term illusions of success.",
+            "wordCount": 41
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "3as-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "Under what condition can universities maintain fair standards?",
+              "promptAr": "ما الشرط الذي يحافظ على نزاهة المعايير الجامعية في النص؟",
+              "options": ["Provided that students cite sources honestly and avoid counterfeit work", "As long as exams are cancelled", "When plagiarism is ignored"],
+              "correctIndex": 0,
+              "explanationEn": "The text states: 'Provided that students cite sources honestly and avoid counterfeit work...'."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "3as-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "___ institutions enforce transparent rules, ethical standards will flourish.",
+              "promptAr": "أكمل أداة الشرط المناسبة (بشرط أن):",
+              "options": ["Provided that", "Although", "Despite"],
+              "correctAnswer": "Provided that"
+            },
+            {
+              "id": "3as-s1-p2",
+              "kind": "meaning",
+              "promptEn": "What is the noun form related to the adjective 'accountable'?",
+              "promptAr": "ما الاسم المشتق من الصفة accountable؟",
+              "options": ["Accountability", "Accounted", "Accountably"],
+              "correctAnswer": "Accountability"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

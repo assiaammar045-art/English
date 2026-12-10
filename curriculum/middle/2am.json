@@ -1,0 +1,139 @@
+{
+  "levelId": "2am",
+  "cycle": "middle",
+  "code": "2AM",
+  "cefrRange": "A1+",
+  "examAlignment": "BEM Foundation",
+  "officialSyllabusPlaceholder": {
+    "status": "PLACEHOLDER_FOR_OFFICIAL_MEN_SYLLABUS",
+    "pasteOfficialSyllabusHere": "[OFFICIAL SYLLABUS PLACEHOLDER - 2AM] Paste the official Algerian Ministry of National Education 2nd Year Middle School English syllabus sequences and competencies here.",
+    "targetCompetenciesPlaceholder": [
+      "PASTE_2AM_INTERACTION_COMPETENCY_HERE",
+      "PASTE_2AM_WRITTEN_PRODUCTION_COMPETENCY_HERE"
+    ],
+    "officialReferenceNote": "Sample starter sequence included for Phase 1 preview only. No official Ministry claims are asserted."
+  },
+  "sequences": [
+    {
+      "id": "2am-seq-1",
+      "number": 1,
+      "titleEn": "Me, My Friends and My Family",
+      "titleAr": "أنا وأصدقائي وعائلتي",
+      "titleFr": "Moi, mes amis et ma famille",
+      "theme": "Physical Description & Routines",
+      "estimatedMinutes": 20,
+      "sections": [
+        {
+          "id": "2am-seq-1-sec-1",
+          "titleEn": "Describing People and Free Time",
+          "titleAr": "وصف الأشخاص وأوقات الفراغ",
+          "titleFr": "Décrire les personnes et les loisirs",
+          "focusSkills": ["listening", "speaking", "reading", "writing"],
+          "maxNewWords": 7,
+          "vocabulary": [
+            {
+              "id": "2am-w-tall",
+              "word": "Tall",
+              "phonetic": "/tɔːl/",
+              "arabicHint": "طويل القامة",
+              "frenchHint": "Grand",
+              "exampleSentence": "My brother is tall and slim.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-curly",
+              "word": "Curly",
+              "phonetic": "/ˈkɜːli/",
+              "arabicHint": "مجعد (الشعر)",
+              "frenchHint": "Bouclé",
+              "exampleSentence": "She has short curly hair.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-hobby",
+              "word": "Hobby",
+              "phonetic": "/ˈhɒbi/",
+              "arabicHint": "هواية",
+              "frenchHint": "Loisir",
+              "exampleSentence": "Reading is my favorite hobby.",
+              "partOfSpeech": "noun"
+            },
+            {
+              "id": "2am-w-always",
+              "word": "Always",
+              "phonetic": "/ˈɔːlweɪz/",
+              "arabicHint": "دائماً",
+              "frenchHint": "Toujours",
+              "exampleSentence": "I always do my homework at five.",
+              "partOfSpeech": "adjective"
+            },
+            {
+              "id": "2am-w-friendly",
+              "word": "Friendly",
+              "phonetic": "/ˈfrendli/",
+              "arabicHint": "ودود",
+              "frenchHint": "Amical",
+              "exampleSentence": "Our neighbor is very friendly.",
+              "partOfSpeech": "adjective"
+            }
+          ],
+          "grammarFocus": ["Present simple & adverbs of frequency", "Have got / Has got"],
+          "communicativeFunctions": ["Describing physical appearance", "Talking about daily hobbies"],
+          "learningSituations": [
+            {
+              "id": "2am-s1-sit-1",
+              "type": "installing_resources",
+              "titleEn": "Best Friend Portrait",
+              "titleAr": "وصف أفضل صديق",
+              "objectiveEn": "Combine physical traits and hobbies in a short paragraph.",
+              "promptEn": "Describe your best friend in 4–5 sentences."
+            }
+          ],
+          "tasks": ["Read a short portrait text", "Write a description of a family member"],
+          "formativeAssessment": "Grammar-in-context fill-in + short descriptive paragraph.",
+          "listeningScript": {
+            "title": "Describing My Best Friend",
+            "lines": [
+              { "speaker": "Salima", "text": "Who is your best friend, Meriem?" },
+              { "speaker": "Meriem", "text": "Her name is Nadia. She is tall with short curly hair and she is very friendly." }
+            ]
+          },
+          "readingText": {
+            "title": "My Brother Karim",
+            "text": "My brother Karim is tall and slim. He has short curly black hair. He is very friendly with our neighbors. Reading science books is his favorite hobby, and he always does his homework at five o'clock.",
+            "wordCount": 36
+          },
+          "comprehensionQuestions": [
+            {
+              "id": "2am-s1-q1",
+              "skill": "specific_detail",
+              "promptEn": "What does Karim look like?",
+              "promptAr": "كيف يبدو مظهر كريم؟",
+              "options": ["Tall and slim with curly hair", "Short with straight hair", "Old with grey hair"],
+              "correctIndex": 0,
+              "explanationEn": "The text states he is tall, slim, and has short curly black hair."
+            }
+          ],
+          "practiceItems": [
+            {
+              "id": "2am-s1-p1",
+              "kind": "gap_fill",
+              "promptEn": "She ___ short curly hair.",
+              "promptAr": "أكمل الفعل المناسب للوصف:",
+              "options": ["has got", "have got", "is got"],
+              "correctAnswer": "has got"
+            },
+            {
+              "id": "2am-s1-p2",
+              "kind": "word_order",
+              "promptEn": "Order: always / I / at five / study.",
+              "promptAr": "رتّب الجملة:",
+              "options": ["I always study at five.", "Always I at five study.", "Study I always five at."],
+              "correctAnswer": "I always study at five."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
